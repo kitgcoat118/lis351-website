@@ -1,0 +1,169 @@
+<!-- =========================================================
+STEP 1: Add the required HTML5 skeleton
+========================================================= -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="styles.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UW Madison campus food review</title>
+
+  </head>
+
+  <body>
+    <!-- =========================================================
+    STEP 2: Build the “top area” (site name + navigation) using simple HTML
+    ========================================================= -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          Food Guide on UW Campus<span class="dot">.</span>
+        </div>
+
+      <nav class="site-nav">
+        <a href="#home">Home</a>
+        <a href="#restaurants">Restaurants</a>
+        <a href="#top-pick">Top Pick</a>
+        <a href="#desserts">Desserts</a>
+      </nav>
+    </div>
+    </header>
+
+    <main>
+
+
+    <!-- =========================================================
+    STEP 3: Hero section + “Get Started button” as a link
+    ========================================================= -->
+    <section id ="home" class="hero">
+      <div class="container hero-content">
+      <h1>Some eats around UW Madison</h1>
+      <p class="hero-subhead">
+        As a student, life is a juggling act — deadlines, internships, social life… and barely any time to think about one very important question: <em>where to eat?</em><br>
+        This page gives quick reviews and personal picks for students who want delicious food without breaking the budget.
+      </p>
+      
+      <a href="#restaurants" class="btn btn-dark">Get Started</a>
+
+    </div>
+    </section>
+    
+
+    <!-- =========================================================
+    STEP 4: Features section (3 blocks) + featured content section
+    ========================================================= -->
+    <section id="restaurants" class="features">
+      <div class="container">
+    
+        <h2 class="section-title">My Recommendations</h2>
+    
+        <div class="features-grid">
+    
+          <article class="feature">
+            <div class="icon">🍜</div>
+            <h3>Best meal when it's freezing</h3>
+            <p>
+              Chen's Dumpling House is where you can get hot soup noodles for under $12–13,
+              perfect for cold weather.
+            </p>
+          </article>
+    
+          <article class="feature" id="desserts">
+            <div class="icon">🍪</div>
+            <h3>Dessert option</h3>
+            <p>
+              Insomnia Cookies serves warm cookies, opens late,
+              and is a popular study snack.
+            </p>
+          </article>
+    
+          <article class="feature">
+            <div class="icon">🍕</div>
+            <h3>Wisconsin Union Restaurants</h3>
+            <p>
+              Strada has a variety of Italian options like pizza and pasta.
+              “Build your own” pizza is my go-to every time!
+            </p>
+          </article>
+    
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured content section -->
+    <section id = "top-pick" class="featured">
+      <div class="container">
+        <h2 class="section-title"><em>My top pick: QQ Express</em></h2>
+
+        <p class="section-lede">
+          This place never goes wrong. They give a generous amount of food at a very reasonable price<br>
+          A 12-dollar plate could feed 2 people and there are many options to choose from.
+        </p>
+
+        <div class="media">
+          <img src="images/qq1.jpg" alt="A takeout container filled with rice and orange chicken from QQ Express"/>
+        </div>
+      </div>
+    </section>
+    
+
+    <!-- =========================================================
+    STEP 5: Two secondary content blocks + CTA section 
+    ========================================================= -->
+    <section class="secondary">
+      <div class="container">
+    
+        <div class="secondary-grid">
+    
+          <article class="card">
+            <div class="card-image img-a"></div>
+            <div class="card-text">
+              <h3>Le C's Milk Tea</h3>
+              <p>What on Earth is better than a sweet treat after a long study session?</p>
+            </div>
+          </article>
+    
+          <article class="card">
+            <div class="card-image img-b"></div>
+            <div class="card-text">
+              <h3>Flamingo Run</h3>
+              <p>Best fast grab-and-go option when you only have 10 minutes between classes.</p>
+            </div>
+          </article>
+    
+        </div>
+    
+      </div>
+    </section>
+    
+
+  </main>
+    
+
+    <!-- =========================================================
+    STEP 6: Footer 
+    ========================================================= -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+    
+        <div class="footer-left">
+          <p>© 2026 Student Food Guide | Created for LIS 351</p>
+          <p>Contact: <a href="mailto:tknguyen7@wisc.edu">tknguyen7@wisc.edu</a></p>
+        </div>
+    
+        <div class="footer-cols">
+          <div class="footer-col">
+            <h4>Links</h4>
+            <a href="#home">Back to Top</a>
+            <a href="https://map.wisc.edu/">UW Campus Map</a>
+          </div>
+        </div>
+    
+      </div>
+    </footer>
+    
+
+
+  </body>
+</html>
